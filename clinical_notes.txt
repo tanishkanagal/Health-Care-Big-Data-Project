@@ -1,0 +1,1000 @@
+2025-10-18T01:34:52 | P1147 | No fever, routine blood pressure check
+2025-11-03T08:34:52 | P1473 | Routine visit, no symptoms
+2025-11-04T10:34:52 | P1043 | Patient reports mild headache
+2025-11-13T14:34:52 | P1473 | Mild fever, sore throat observed
+2025-10-23T07:34:52 | P1473 | Mild fever, sore throat observed
+2025-11-02T05:34:52 | P1472 | Patient reports breathlessness and fever
+2025-11-05T11:34:52 | P1473 | Routine visit, no symptoms
+2025-10-26T04:34:52 | P1153 | Patient healthy, regular medication
+2025-11-05T05:34:52 | P1466 | Patient healthy, regular medication
+2025-11-02T23:34:52 | P1478 | No fever, routine blood pressure check
+2025-11-01T12:34:52 | P1489 | Patient reports mild headache
+2025-10-26T20:34:52 | P1479 | No fever, routine blood pressure check
+2025-10-31T10:34:52 | P1249 | Patient reports breathlessness and fever
+2025-10-24T09:34:52 | P1046 | Patient reports severe cough and fever
+2025-11-04T05:34:52 | P1163 | Patient healthy, regular medication
+2025-11-11T17:34:52 | P1217 | Patient reports severe cough and fever
+2025-10-24T23:34:52 | P1336 | Patient reports breathlessness and fever
+2025-11-06T03:34:52 | P1137 | Routine visit, no symptoms
+2025-10-15T01:34:52 | P1481 | Patient reports mild headache
+2025-11-11T12:34:52 | P1068 | Patient reports breathlessness and fever
+2025-10-27T16:34:52 | P1321 | Patient reports breathlessness and fever
+2025-11-10T23:34:52 | P1030 | Patient reports mild headache
+2025-10-23T15:34:52 | P1004 | Patient healthy, regular medication
+2025-10-22T17:34:52 | P1357 | Routine visit, no symptoms
+2025-10-23T01:34:52 | P1028 | No fever, routine blood pressure check
+2025-10-23T06:34:52 | P1107 | Patient reports breathlessness and fever
+2025-11-05T08:34:52 | P1059 | Mild fever, sore throat observed
+2025-11-08T22:34:52 | P1206 | Breathlessness, cough worsened
+2025-11-12T15:34:52 | P1037 | Patient healthy, regular medication
+2025-10-18T11:34:52 | P1432 | Mild fever, sore throat observed
+2025-10-19T08:34:52 | P1226 | Mild fever, sore throat observed
+2025-11-13T04:34:52 | P1113 | No fever, routine blood pressure check
+2025-11-02T06:34:52 | P1254 | No fever, routine blood pressure check
+2025-10-28T17:34:52 | P1077 | Mild fever, sore throat observed
+2025-11-04T13:34:52 | P1407 | Patient healthy, regular medication
+2025-10-20T02:34:52 | P1179 | Patient reports breathlessness and fever
+2025-10-20T20:34:52 | P1500 | Patient reports severe cough and fever
+2025-10-24T02:34:52 | P1122 | Mild fever, sore throat observed
+2025-11-11T21:34:52 | P1495 | Breathlessness, cough worsened
+2025-10-27T20:34:52 | P1207 | Breathlessness, cough worsened
+2025-10-14T21:34:52 | P1022 | Mild fever, sore throat observed
+2025-11-12T21:34:52 | P1230 | Patient reports severe cough and fever
+2025-11-02T17:34:52 | P1313 | Routine visit, no symptoms
+2025-11-04T10:34:52 | P1500 | Patient reports breathlessness and fever
+2025-11-13T05:34:52 | P1177 | Patient reports breathlessness and fever
+2025-10-15T02:34:52 | P1259 | Routine visit, no symptoms
+2025-10-16T23:34:52 | P1302 | Patient reports mild headache
+2025-11-02T19:34:52 | P1355 | Patient healthy, regular medication
+2025-10-16T05:34:52 | P1340 | Mild fever, sore throat observed
+2025-11-06T11:34:52 | P1080 | Patient reports breathlessness and fever
+2025-11-06T17:34:52 | P1104 | Patient reports breathlessness and fever
+2025-11-07T00:34:52 | P1251 | Mild fever, sore throat observed
+2025-10-16T21:34:52 | P1421 | Routine visit, no symptoms
+2025-10-19T06:34:52 | P1002 | Patient reports severe cough and fever
+2025-10-30T02:34:52 | P1051 | Routine visit, no symptoms
+2025-11-02T03:34:52 | P1025 | Mild fever, sore throat observed
+2025-11-06T03:34:52 | P1397 | Mild fever, sore throat observed
+2025-10-21T14:34:52 | P1102 | Routine visit, no symptoms
+2025-11-01T02:34:52 | P1327 | Mild fever, sore throat observed
+2025-11-04T10:34:52 | P1211 | Patient reports severe cough and fever
+2025-11-02T03:34:52 | P1039 | Routine visit, no symptoms
+2025-10-25T11:34:52 | P1071 | Patient reports breathlessness and fever
+2025-10-31T05:34:52 | P1378 | Breathlessness, cough worsened
+2025-10-25T12:34:52 | P1201 | Patient reports mild headache
+2025-11-11T01:34:52 | P1495 | Breathlessness, cough worsened
+2025-10-21T17:34:52 | P1460 | Mild fever, sore throat observed
+2025-10-22T18:34:52 | P1251 | Breathlessness, cough worsened
+2025-11-13T05:34:52 | P1057 | No fever, routine blood pressure check
+2025-11-10T18:34:52 | P1118 | Breathlessness, cough worsened
+2025-10-28T13:34:52 | P1054 | Breathlessness, cough worsened
+2025-11-03T03:34:52 | P1003 | Patient healthy, regular medication
+2025-10-25T20:34:52 | P1173 | Mild fever, sore throat observed
+2025-11-01T18:34:52 | P1008 | Mild fever, sore throat observed
+2025-10-17T08:34:52 | P1479 | Mild fever, sore throat observed
+2025-10-24T11:34:52 | P1082 | Mild fever, sore throat observed
+2025-11-05T12:34:52 | P1419 | Breathlessness, cough worsened
+2025-10-31T03:34:52 | P1003 | Routine visit, no symptoms
+2025-10-29T21:34:52 | P1390 | Patient healthy, regular medication
+2025-11-09T21:34:52 | P1055 | Patient healthy, regular medication
+2025-10-18T06:34:52 | P1389 | Patient reports severe cough and fever
+2025-11-08T13:34:52 | P1072 | Breathlessness, cough worsened
+2025-10-26T13:34:52 | P1192 | Patient reports severe cough and fever
+2025-11-10T22:34:52 | P1350 | Routine visit, no symptoms
+2025-10-25T08:34:52 | P1011 | Routine visit, no symptoms
+2025-11-01T14:34:52 | P1465 | Routine visit, no symptoms
+2025-10-22T18:34:52 | P1090 | Patient healthy, regular medication
+2025-11-09T23:34:52 | P1441 | Patient healthy, regular medication
+2025-11-01T08:34:52 | P1373 | Patient reports breathlessness and fever
+2025-11-08T09:34:52 | P1492 | Breathlessness, cough worsened
+2025-10-19T04:34:52 | P1377 | Patient reports breathlessness and fever
+2025-10-20T23:34:52 | P1098 | No fever, routine blood pressure check
+2025-10-20T00:34:52 | P1494 | Patient reports mild headache
+2025-10-30T14:34:52 | P1217 | Patient reports severe cough and fever
+2025-11-06T13:34:52 | P1036 | Patient reports breathlessness and fever
+2025-10-17T16:34:52 | P1452 | No fever, routine blood pressure check
+2025-11-02T17:34:52 | P1079 | Patient reports mild headache
+2025-10-24T21:34:52 | P1209 | Breathlessness, cough worsened
+2025-11-07T22:34:52 | P1248 | Routine visit, no symptoms
+2025-10-20T03:34:52 | P1346 | Patient reports mild headache
+2025-11-06T06:34:52 | P1310 | Breathlessness, cough worsened
+2025-10-17T17:34:52 | P1293 | Routine visit, no symptoms
+2025-11-03T14:34:52 | P1310 | Routine visit, no symptoms
+2025-11-09T08:34:52 | P1141 | Patient healthy, regular medication
+2025-10-26T01:34:52 | P1305 | Routine visit, no symptoms
+2025-10-16T04:34:52 | P1428 | No fever, routine blood pressure check
+2025-11-09T10:34:52 | P1354 | Breathlessness, cough worsened
+2025-10-20T16:34:52 | P1233 | Patient reports mild headache
+2025-11-06T14:34:52 | P1286 | Mild fever, sore throat observed
+2025-11-01T12:34:52 | P1318 | Routine visit, no symptoms
+2025-10-25T15:34:52 | P1406 | Patient healthy, regular medication
+2025-10-30T07:34:52 | P1109 | Patient reports mild headache
+2025-11-03T01:34:52 | P1125 | Patient reports severe cough and fever
+2025-11-03T13:34:52 | P1180 | Patient reports breathlessness and fever
+2025-10-15T17:34:52 | P1330 | Mild fever, sore throat observed
+2025-10-23T17:34:52 | P1377 | Patient reports mild headache
+2025-11-04T22:34:52 | P1013 | Patient reports breathlessness and fever
+2025-11-03T09:34:52 | P1413 | Breathlessness, cough worsened
+2025-10-31T04:34:52 | P1161 | Patient reports breathlessness and fever
+2025-10-21T00:34:52 | P1012 | No fever, routine blood pressure check
+2025-10-28T01:34:52 | P1210 | Patient reports severe cough and fever
+2025-10-28T15:34:52 | P1089 | Patient reports mild headache
+2025-10-15T07:34:52 | P1376 | Routine visit, no symptoms
+2025-10-19T08:34:52 | P1135 | Patient reports mild headache
+2025-11-05T17:34:52 | P1253 | Mild fever, sore throat observed
+2025-11-02T15:34:52 | P1009 | No fever, routine blood pressure check
+2025-10-17T07:34:52 | P1127 | Routine visit, no symptoms
+2025-10-18T09:34:52 | P1079 | Breathlessness, cough worsened
+2025-10-21T15:34:52 | P1139 | Mild fever, sore throat observed
+2025-10-31T10:34:52 | P1330 | Breathlessness, cough worsened
+2025-10-20T03:34:52 | P1091 | Patient healthy, regular medication
+2025-11-12T14:34:52 | P1128 | Routine visit, no symptoms
+2025-10-19T00:34:52 | P1098 | Breathlessness, cough worsened
+2025-11-06T19:34:52 | P1195 | Patient healthy, regular medication
+2025-11-12T14:34:52 | P1090 | Mild fever, sore throat observed
+2025-10-29T12:34:52 | P1067 | Routine visit, no symptoms
+2025-11-09T17:34:52 | P1079 | Patient healthy, regular medication
+2025-10-17T10:34:52 | P1302 | Patient reports breathlessness and fever
+2025-10-20T01:34:52 | P1128 | Patient reports breathlessness and fever
+2025-11-12T18:34:52 | P1487 | Patient healthy, regular medication
+2025-11-09T02:34:52 | P1010 | Routine visit, no symptoms
+2025-11-10T09:34:52 | P1290 | Patient reports mild headache
+2025-11-10T12:34:52 | P1158 | Patient healthy, regular medication
+2025-11-13T13:34:52 | P1236 | Routine visit, no symptoms
+2025-10-16T10:34:52 | P1101 | Breathlessness, cough worsened
+2025-10-24T09:34:52 | P1454 | Patient reports severe cough and fever
+2025-11-02T01:34:52 | P1012 | No fever, routine blood pressure check
+2025-10-15T06:34:52 | P1109 | Patient healthy, regular medication
+2025-10-24T08:34:52 | P1262 | Routine visit, no symptoms
+2025-11-02T12:34:52 | P1478 | Routine visit, no symptoms
+2025-10-20T23:34:52 | P1214 | Patient healthy, regular medication
+2025-10-29T19:34:52 | P1084 | Patient reports severe cough and fever
+2025-10-28T19:34:52 | P1243 | Routine visit, no symptoms
+2025-10-15T00:34:52 | P1045 | No fever, routine blood pressure check
+2025-11-03T00:34:52 | P1457 | Mild fever, sore throat observed
+2025-10-16T15:34:52 | P1377 | Breathlessness, cough worsened
+2025-10-17T21:34:52 | P1487 | Patient reports severe cough and fever
+2025-10-15T04:34:52 | P1256 | Breathlessness, cough worsened
+2025-11-08T03:34:52 | P1021 | Breathlessness, cough worsened
+2025-11-07T02:34:52 | P1270 | Patient reports mild headache
+2025-11-05T20:34:52 | P1157 | Mild fever, sore throat observed
+2025-11-13T14:34:52 | P1454 | Patient healthy, regular medication
+2025-11-02T22:34:52 | P1288 | Routine visit, no symptoms
+2025-10-15T16:34:52 | P1343 | Mild fever, sore throat observed
+2025-11-04T04:34:52 | P1190 | Patient reports breathlessness and fever
+2025-11-09T19:34:52 | P1467 | Patient reports mild headache
+2025-11-07T11:34:52 | P1489 | Patient reports mild headache
+2025-10-29T01:34:52 | P1344 | No fever, routine blood pressure check
+2025-11-12T08:34:52 | P1093 | Mild fever, sore throat observed
+2025-10-20T07:34:52 | P1276 | Routine visit, no symptoms
+2025-10-26T15:34:52 | P1475 | Breathlessness, cough worsened
+2025-11-06T11:34:52 | P1428 | Breathlessness, cough worsened
+2025-11-05T07:34:52 | P1468 | Patient reports mild headache
+2025-10-26T20:34:52 | P1356 | Mild fever, sore throat observed
+2025-11-03T01:34:52 | P1465 | Mild fever, sore throat observed
+2025-11-08T02:34:52 | P1123 | Mild fever, sore throat observed
+2025-11-10T09:34:52 | P1162 | Breathlessness, cough worsened
+2025-10-18T05:34:52 | P1278 | Mild fever, sore throat observed
+2025-10-16T14:34:52 | P1489 | Patient reports mild headache
+2025-10-16T10:34:52 | P1286 | Breathlessness, cough worsened
+2025-10-27T11:34:52 | P1039 | Breathlessness, cough worsened
+2025-11-01T00:34:52 | P1019 | Patient reports severe cough and fever
+2025-11-06T07:34:52 | P1365 | Patient reports breathlessness and fever
+2025-10-24T13:34:52 | P1073 | No fever, routine blood pressure check
+2025-10-27T05:34:52 | P1380 | Patient healthy, regular medication
+2025-11-01T23:34:52 | P1475 | Patient reports severe cough and fever
+2025-11-08T01:34:52 | P1125 | Patient reports severe cough and fever
+2025-10-22T22:34:52 | P1488 | Patient reports breathlessness and fever
+2025-10-20T07:34:52 | P1219 | Routine visit, no symptoms
+2025-10-15T18:34:52 | P1274 | Breathlessness, cough worsened
+2025-11-10T10:34:52 | P1045 | Patient reports breathlessness and fever
+2025-10-31T12:34:52 | P1127 | Routine visit, no symptoms
+2025-11-08T19:34:52 | P1217 | Breathlessness, cough worsened
+2025-11-07T08:34:52 | P1054 | Mild fever, sore throat observed
+2025-10-15T20:34:52 | P1090 | Routine visit, no symptoms
+2025-10-31T06:34:52 | P1235 | Breathlessness, cough worsened
+2025-10-18T16:34:52 | P1101 | Routine visit, no symptoms
+2025-11-12T17:34:52 | P1024 | Patient reports mild headache
+2025-11-10T11:34:52 | P1277 | Patient reports breathlessness and fever
+2025-10-27T12:34:52 | P1497 | Mild fever, sore throat observed
+2025-11-02T09:34:52 | P1421 | No fever, routine blood pressure check
+2025-11-10T17:34:52 | P1218 | Patient healthy, regular medication
+2025-10-16T21:34:52 | P1159 | Patient healthy, regular medication
+2025-11-05T16:34:52 | P1236 | Breathlessness, cough worsened
+2025-11-12T15:34:52 | P1124 | Breathlessness, cough worsened
+2025-10-29T02:34:52 | P1016 | Patient healthy, regular medication
+2025-11-10T02:34:52 | P1439 | No fever, routine blood pressure check
+2025-10-31T15:34:52 | P1094 | Mild fever, sore throat observed
+2025-10-22T02:34:52 | P1168 | No fever, routine blood pressure check
+2025-11-09T14:34:52 | P1481 | Mild fever, sore throat observed
+2025-10-29T13:34:52 | P1276 | Breathlessness, cough worsened
+2025-10-28T06:34:52 | P1257 | No fever, routine blood pressure check
+2025-11-13T13:34:52 | P1336 | Patient reports breathlessness and fever
+2025-11-02T14:34:52 | P1009 | Patient healthy, regular medication
+2025-11-11T01:34:52 | P1007 | Patient reports mild headache
+2025-11-10T18:34:52 | P1024 | Patient healthy, regular medication
+2025-10-20T03:34:52 | P1126 | Patient reports mild headache
+2025-11-06T12:34:52 | P1494 | Breathlessness, cough worsened
+2025-11-05T20:34:52 | P1497 | Patient reports mild headache
+2025-11-11T06:34:52 | P1289 | Breathlessness, cough worsened
+2025-10-22T16:34:52 | P1416 | Patient reports severe cough and fever
+2025-10-24T23:34:52 | P1356 | Breathlessness, cough worsened
+2025-11-06T06:34:52 | P1251 | Routine visit, no symptoms
+2025-10-31T14:34:52 | P1350 | No fever, routine blood pressure check
+2025-10-24T02:34:52 | P1409 | No fever, routine blood pressure check
+2025-10-19T21:34:52 | P1287 | No fever, routine blood pressure check
+2025-10-22T10:34:52 | P1048 | Breathlessness, cough worsened
+2025-11-05T13:34:52 | P1029 | Breathlessness, cough worsened
+2025-11-07T19:34:52 | P1471 | Routine visit, no symptoms
+2025-10-24T22:34:52 | P1445 | Breathlessness, cough worsened
+2025-10-17T04:34:52 | P1480 | Mild fever, sore throat observed
+2025-10-23T03:34:52 | P1211 | No fever, routine blood pressure check
+2025-10-20T19:34:52 | P1282 | No fever, routine blood pressure check
+2025-11-10T08:34:52 | P1012 | Patient reports mild headache
+2025-11-05T12:34:52 | P1143 | Mild fever, sore throat observed
+2025-10-18T02:34:52 | P1414 | Patient reports mild headache
+2025-10-17T09:34:52 | P1310 | Patient reports mild headache
+2025-11-05T17:34:52 | P1484 | Breathlessness, cough worsened
+2025-10-23T16:34:52 | P1369 | Mild fever, sore throat observed
+2025-10-20T07:34:52 | P1393 | Patient reports mild headache
+2025-10-18T00:34:52 | P1169 | Breathlessness, cough worsened
+2025-10-28T07:34:52 | P1028 | Patient reports mild headache
+2025-10-19T11:34:52 | P1083 | Patient reports mild headache
+2025-10-19T12:34:52 | P1451 | No fever, routine blood pressure check
+2025-11-03T21:34:52 | P1193 | No fever, routine blood pressure check
+2025-11-11T18:34:52 | P1380 | Patient healthy, regular medication
+2025-10-27T19:34:52 | P1413 | Patient reports breathlessness and fever
+2025-10-25T23:34:52 | P1388 | Patient reports breathlessness and fever
+2025-11-04T21:34:52 | P1349 | Mild fever, sore throat observed
+2025-10-31T09:34:52 | P1368 | No fever, routine blood pressure check
+2025-10-28T22:34:52 | P1425 | Patient reports severe cough and fever
+2025-10-15T06:34:52 | P1196 | Mild fever, sore throat observed
+2025-11-03T03:34:52 | P1392 | No fever, routine blood pressure check
+2025-10-15T13:34:52 | P1315 | No fever, routine blood pressure check
+2025-10-21T12:34:52 | P1174 | Patient healthy, regular medication
+2025-11-01T03:34:52 | P1454 | Patient reports severe cough and fever
+2025-10-19T07:34:52 | P1132 | Breathlessness, cough worsened
+2025-11-11T03:34:52 | P1140 | Breathlessness, cough worsened
+2025-10-17T10:34:52 | P1232 | Routine visit, no symptoms
+2025-10-21T16:34:52 | P1238 | Mild fever, sore throat observed
+2025-11-07T21:34:52 | P1348 | Mild fever, sore throat observed
+2025-11-08T20:34:52 | P1464 | Breathlessness, cough worsened
+2025-10-19T08:34:52 | P1051 | Patient healthy, regular medication
+2025-10-25T17:34:52 | P1229 | Patient healthy, regular medication
+2025-10-31T17:34:52 | P1430 | No fever, routine blood pressure check
+2025-10-16T11:34:52 | P1366 | Patient reports severe cough and fever
+2025-10-20T05:34:52 | P1104 | Patient healthy, regular medication
+2025-10-21T04:34:52 | P1120 | Patient healthy, regular medication
+2025-11-10T14:34:52 | P1007 | Patient reports severe cough and fever
+2025-11-01T06:34:52 | P1100 | Mild fever, sore throat observed
+2025-10-22T12:34:52 | P1500 | Patient healthy, regular medication
+2025-11-07T09:34:52 | P1291 | Breathlessness, cough worsened
+2025-10-27T02:34:52 | P1035 | Patient reports severe cough and fever
+2025-10-26T18:34:52 | P1306 | Patient reports severe cough and fever
+2025-10-27T10:34:52 | P1385 | Routine visit, no symptoms
+2025-11-07T17:34:52 | P1492 | Patient reports mild headache
+2025-10-21T19:34:52 | P1473 | Patient reports mild headache
+2025-11-01T07:34:52 | P1217 | Routine visit, no symptoms
+2025-11-11T06:34:52 | P1412 | No fever, routine blood pressure check
+2025-10-19T23:34:52 | P1332 | Mild fever, sore throat observed
+2025-10-18T15:34:52 | P1444 | No fever, routine blood pressure check
+2025-10-16T08:34:52 | P1256 | Patient reports severe cough and fever
+2025-10-14T21:34:52 | P1314 | No fever, routine blood pressure check
+2025-11-02T06:34:52 | P1056 | Mild fever, sore throat observed
+2025-10-16T23:34:52 | P1427 | Patient reports mild headache
+2025-11-05T21:34:52 | P1392 | Patient reports severe cough and fever
+2025-10-27T01:34:52 | P1401 | Breathlessness, cough worsened
+2025-11-10T03:34:52 | P1168 | Patient reports mild headache
+2025-10-26T15:34:52 | P1053 | Breathlessness, cough worsened
+2025-10-15T09:34:52 | P1097 | Mild fever, sore throat observed
+2025-10-27T12:34:52 | P1370 | Breathlessness, cough worsened
+2025-10-15T08:34:52 | P1486 | Patient reports mild headache
+2025-11-03T13:34:52 | P1335 | Patient reports breathlessness and fever
+2025-11-02T12:34:52 | P1290 | No fever, routine blood pressure check
+2025-11-03T05:34:52 | P1475 | Patient reports mild headache
+2025-11-09T13:34:52 | P1364 | Routine visit, no symptoms
+2025-10-26T10:34:52 | P1110 | Breathlessness, cough worsened
+2025-11-01T15:34:52 | P1124 | Patient reports breathlessness and fever
+2025-10-25T05:34:52 | P1169 | Patient reports mild headache
+2025-10-17T17:34:52 | P1354 | Mild fever, sore throat observed
+2025-11-07T06:34:52 | P1448 | Patient reports severe cough and fever
+2025-11-09T13:34:52 | P1480 | Patient reports severe cough and fever
+2025-10-23T19:34:52 | P1008 | No fever, routine blood pressure check
+2025-10-30T22:34:52 | P1191 | Breathlessness, cough worsened
+2025-10-31T22:34:52 | P1089 | Patient reports breathlessness and fever
+2025-10-18T07:34:52 | P1483 | Patient reports severe cough and fever
+2025-10-15T03:34:52 | P1048 | Breathlessness, cough worsened
+2025-11-12T02:34:52 | P1165 | Routine visit, no symptoms
+2025-11-04T16:34:52 | P1135 | Patient healthy, regular medication
+2025-10-25T09:34:52 | P1090 | Patient healthy, regular medication
+2025-11-05T05:34:52 | P1010 | Patient healthy, regular medication
+2025-11-08T05:34:52 | P1112 | Patient reports severe cough and fever
+2025-10-31T06:34:52 | P1455 | Breathlessness, cough worsened
+2025-11-02T17:34:52 | P1361 | Mild fever, sore throat observed
+2025-10-14T21:34:52 | P1164 | Patient reports breathlessness and fever
+2025-11-12T12:34:52 | P1225 | No fever, routine blood pressure check
+2025-11-06T09:34:52 | P1096 | Mild fever, sore throat observed
+2025-10-31T08:34:52 | P1305 | Patient healthy, regular medication
+2025-11-11T06:34:52 | P1053 | No fever, routine blood pressure check
+2025-11-05T03:34:52 | P1077 | Patient reports severe cough and fever
+2025-10-24T22:34:52 | P1091 | Mild fever, sore throat observed
+2025-10-16T03:34:52 | P1259 | Mild fever, sore throat observed
+2025-11-09T17:34:52 | P1304 | Patient reports breathlessness and fever
+2025-10-25T16:34:52 | P1340 | No fever, routine blood pressure check
+2025-10-20T13:34:52 | P1056 | Patient reports severe cough and fever
+2025-11-02T11:34:52 | P1127 | Patient reports breathlessness and fever
+2025-11-08T14:34:52 | P1148 | Mild fever, sore throat observed
+2025-10-30T18:34:52 | P1412 | Patient reports breathlessness and fever
+2025-10-19T01:34:52 | P1194 | Routine visit, no symptoms
+2025-11-11T09:34:52 | P1144 | Mild fever, sore throat observed
+2025-10-31T15:34:52 | P1189 | Patient reports mild headache
+2025-11-06T20:34:52 | P1255 | Patient reports breathlessness and fever
+2025-11-02T06:34:52 | P1106 | Mild fever, sore throat observed
+2025-11-05T12:34:52 | P1444 | Patient reports breathlessness and fever
+2025-11-04T09:34:52 | P1459 | Mild fever, sore throat observed
+2025-10-16T16:34:52 | P1189 | Routine visit, no symptoms
+2025-10-28T22:34:52 | P1144 | Breathlessness, cough worsened
+2025-11-05T21:34:52 | P1290 | Breathlessness, cough worsened
+2025-11-01T01:34:52 | P1488 | Breathlessness, cough worsened
+2025-11-10T11:34:52 | P1027 | Breathlessness, cough worsened
+2025-10-17T07:34:52 | P1091 | Patient reports breathlessness and fever
+2025-10-31T01:34:52 | P1142 | Breathlessness, cough worsened
+2025-10-18T04:34:52 | P1045 | Breathlessness, cough worsened
+2025-11-09T21:34:52 | P1273 | Patient healthy, regular medication
+2025-10-26T23:34:52 | P1143 | Patient reports breathlessness and fever
+2025-10-27T04:34:52 | P1046 | Patient reports severe cough and fever
+2025-10-18T12:34:52 | P1425 | Patient reports breathlessness and fever
+2025-10-14T17:34:52 | P1484 | No fever, routine blood pressure check
+2025-10-14T19:34:52 | P1476 | Breathlessness, cough worsened
+2025-11-12T03:34:52 | P1020 | Patient reports mild headache
+2025-11-11T18:34:52 | P1326 | Breathlessness, cough worsened
+2025-11-13T12:34:52 | P1284 | Breathlessness, cough worsened
+2025-10-19T14:34:52 | P1172 | Patient reports breathlessness and fever
+2025-10-14T19:34:52 | P1447 | Patient reports mild headache
+2025-10-18T23:34:52 | P1469 | Patient healthy, regular medication
+2025-11-10T00:34:52 | P1427 | Patient reports breathlessness and fever
+2025-11-08T19:34:52 | P1400 | Patient reports mild headache
+2025-10-23T16:34:52 | P1121 | Mild fever, sore throat observed
+2025-10-18T14:34:52 | P1204 | Patient reports breathlessness and fever
+2025-11-04T05:34:52 | P1122 | Patient reports breathlessness and fever
+2025-10-22T08:34:52 | P1076 | Patient reports severe cough and fever
+2025-11-11T06:34:52 | P1122 | Patient reports mild headache
+2025-10-29T22:34:52 | P1469 | Breathlessness, cough worsened
+2025-10-23T09:34:52 | P1273 | Patient healthy, regular medication
+2025-10-24T19:34:52 | P1433 | Patient reports breathlessness and fever
+2025-10-15T00:34:52 | P1119 | Patient reports mild headache
+2025-10-21T13:34:52 | P1131 | Breathlessness, cough worsened
+2025-11-04T23:34:52 | P1140 | Breathlessness, cough worsened
+2025-10-23T12:34:52 | P1195 | Breathlessness, cough worsened
+2025-10-25T04:34:52 | P1343 | Patient reports breathlessness and fever
+2025-10-30T12:34:52 | P1406 | Patient healthy, regular medication
+2025-11-10T05:34:52 | P1150 | Mild fever, sore throat observed
+2025-10-29T01:34:52 | P1497 | No fever, routine blood pressure check
+2025-11-05T23:34:52 | P1253 | Patient reports severe cough and fever
+2025-11-12T07:34:52 | P1165 | Patient reports breathlessness and fever
+2025-11-04T11:34:52 | P1109 | Routine visit, no symptoms
+2025-10-21T05:34:52 | P1436 | Patient reports severe cough and fever
+2025-10-16T23:34:52 | P1133 | Routine visit, no symptoms
+2025-10-29T04:34:52 | P1489 | Patient reports severe cough and fever
+2025-10-21T05:34:52 | P1233 | Mild fever, sore throat observed
+2025-10-15T17:34:52 | P1333 | Mild fever, sore throat observed
+2025-10-23T02:34:52 | P1198 | No fever, routine blood pressure check
+2025-11-06T05:34:52 | P1171 | Patient healthy, regular medication
+2025-11-03T02:34:52 | P1490 | Routine visit, no symptoms
+2025-10-20T01:34:52 | P1372 | Routine visit, no symptoms
+2025-10-18T21:34:52 | P1156 | Breathlessness, cough worsened
+2025-10-27T04:34:52 | P1016 | No fever, routine blood pressure check
+2025-11-10T11:34:52 | P1431 | Patient reports breathlessness and fever
+2025-11-13T11:34:52 | P1114 | No fever, routine blood pressure check
+2025-10-19T10:34:52 | P1416 | No fever, routine blood pressure check
+2025-10-27T23:34:52 | P1462 | Breathlessness, cough worsened
+2025-10-26T02:34:52 | P1251 | Patient reports severe cough and fever
+2025-10-25T06:34:52 | P1241 | No fever, routine blood pressure check
+2025-10-17T13:34:52 | P1146 | Patient reports mild headache
+2025-10-27T17:34:52 | P1437 | Routine visit, no symptoms
+2025-10-26T02:34:52 | P1398 | Routine visit, no symptoms
+2025-10-18T02:34:52 | P1441 | Mild fever, sore throat observed
+2025-10-30T18:34:52 | P1144 | Patient reports severe cough and fever
+2025-10-29T19:34:52 | P1249 | Breathlessness, cough worsened
+2025-11-12T22:34:52 | P1211 | Patient reports breathlessness and fever
+2025-10-15T19:34:52 | P1074 | Patient healthy, regular medication
+2025-11-13T08:34:52 | P1366 | Mild fever, sore throat observed
+2025-10-21T04:34:52 | P1333 | Patient reports breathlessness and fever
+2025-10-28T13:34:52 | P1357 | Breathlessness, cough worsened
+2025-10-27T19:34:52 | P1245 | Patient reports breathlessness and fever
+2025-11-11T02:34:52 | P1155 | No fever, routine blood pressure check
+2025-10-21T18:34:52 | P1174 | Breathlessness, cough worsened
+2025-10-28T16:34:52 | P1358 | Patient reports mild headache
+2025-11-04T03:34:52 | P1232 | Patient reports breathlessness and fever
+2025-10-26T17:34:52 | P1323 | No fever, routine blood pressure check
+2025-10-31T18:34:52 | P1023 | Mild fever, sore throat observed
+2025-10-21T13:34:52 | P1111 | Patient reports breathlessness and fever
+2025-11-02T18:34:52 | P1220 | Patient healthy, regular medication
+2025-11-03T02:34:52 | P1427 | Patient reports severe cough and fever
+2025-10-17T04:34:52 | P1307 | No fever, routine blood pressure check
+2025-10-29T03:34:52 | P1368 | Routine visit, no symptoms
+2025-10-28T08:34:52 | P1316 | Patient reports breathlessness and fever
+2025-11-09T06:34:52 | P1113 | Routine visit, no symptoms
+2025-10-20T22:34:52 | P1078 | Patient reports severe cough and fever
+2025-11-01T03:34:52 | P1160 | Breathlessness, cough worsened
+2025-10-25T03:34:52 | P1463 | Patient reports breathlessness and fever
+2025-11-03T04:34:52 | P1439 | Routine visit, no symptoms
+2025-10-23T15:34:52 | P1186 | Patient reports breathlessness and fever
+2025-10-20T10:34:52 | P1093 | Mild fever, sore throat observed
+2025-10-24T13:34:52 | P1179 | Patient healthy, regular medication
+2025-11-01T00:34:52 | P1400 | Mild fever, sore throat observed
+2025-10-23T19:34:52 | P1212 | Mild fever, sore throat observed
+2025-11-11T05:34:52 | P1437 | Patient reports severe cough and fever
+2025-10-24T02:34:52 | P1447 | Mild fever, sore throat observed
+2025-10-28T21:34:52 | P1120 | Patient healthy, regular medication
+2025-10-18T23:34:52 | P1495 | Routine visit, no symptoms
+2025-10-24T09:34:52 | P1284 | Patient reports severe cough and fever
+2025-10-26T21:34:52 | P1146 | Patient reports breathlessness and fever
+2025-10-17T15:34:52 | P1365 | Patient healthy, regular medication
+2025-11-13T06:34:52 | P1203 | Patient healthy, regular medication
+2025-11-02T08:34:52 | P1119 | Patient reports severe cough and fever
+2025-10-30T17:34:52 | P1361 | No fever, routine blood pressure check
+2025-11-06T10:34:52 | P1309 | Patient reports severe cough and fever
+2025-11-06T19:34:52 | P1433 | Patient reports mild headache
+2025-10-14T21:34:52 | P1088 | Mild fever, sore throat observed
+2025-10-24T18:34:52 | P1261 | No fever, routine blood pressure check
+2025-11-01T17:34:52 | P1078 | Patient healthy, regular medication
+2025-10-21T04:34:52 | P1138 | Patient reports severe cough and fever
+2025-11-09T21:34:52 | P1175 | No fever, routine blood pressure check
+2025-10-16T22:34:52 | P1057 | Patient reports mild headache
+2025-10-17T20:34:52 | P1480 | Patient reports severe cough and fever
+2025-11-07T09:34:52 | P1230 | Breathlessness, cough worsened
+2025-10-18T22:34:52 | P1177 | Patient healthy, regular medication
+2025-11-07T01:34:52 | P1500 | Patient reports mild headache
+2025-11-08T21:34:52 | P1086 | No fever, routine blood pressure check
+2025-10-21T23:34:52 | P1246 | Patient reports breathlessness and fever
+2025-10-31T02:34:52 | P1195 | Routine visit, no symptoms
+2025-10-30T16:34:52 | P1405 | Routine visit, no symptoms
+2025-11-06T12:34:52 | P1030 | Patient reports breathlessness and fever
+2025-10-20T12:34:52 | P1067 | Breathlessness, cough worsened
+2025-10-15T12:34:52 | P1398 | No fever, routine blood pressure check
+2025-10-26T19:34:52 | P1378 | No fever, routine blood pressure check
+2025-10-15T02:34:52 | P1178 | Patient healthy, regular medication
+2025-10-19T07:34:52 | P1418 | Mild fever, sore throat observed
+2025-10-30T09:34:52 | P1028 | Routine visit, no symptoms
+2025-10-18T10:34:52 | P1220 | Patient reports severe cough and fever
+2025-11-08T03:34:52 | P1372 | Mild fever, sore throat observed
+2025-11-10T18:34:52 | P1343 | Routine visit, no symptoms
+2025-10-15T09:34:52 | P1129 | Patient healthy, regular medication
+2025-10-29T10:34:52 | P1233 | Patient reports breathlessness and fever
+2025-11-05T01:34:52 | P1314 | Patient healthy, regular medication
+2025-11-04T06:34:52 | P1019 | No fever, routine blood pressure check
+2025-11-04T14:34:52 | P1261 | Patient reports severe cough and fever
+2025-11-08T13:34:52 | P1373 | Routine visit, no symptoms
+2025-10-28T10:34:52 | P1157 | Breathlessness, cough worsened
+2025-11-08T09:34:52 | P1299 | Mild fever, sore throat observed
+2025-11-11T06:34:52 | P1133 | No fever, routine blood pressure check
+2025-11-10T21:34:52 | P1357 | No fever, routine blood pressure check
+2025-11-09T19:34:52 | P1114 | Patient healthy, regular medication
+2025-10-22T07:34:52 | P1177 | Patient reports mild headache
+2025-10-22T20:34:52 | P1408 | Breathlessness, cough worsened
+2025-11-03T19:34:52 | P1001 | Patient reports mild headache
+2025-11-01T09:34:52 | P1236 | Routine visit, no symptoms
+2025-10-26T12:34:52 | P1182 | Patient reports mild headache
+2025-10-16T20:34:52 | P1139 | Patient reports severe cough and fever
+2025-11-01T04:34:52 | P1239 | Patient reports mild headache
+2025-11-11T17:34:52 | P1434 | Mild fever, sore throat observed
+2025-10-17T16:34:52 | P1360 | Patient reports breathlessness and fever
+2025-11-09T05:34:52 | P1134 | Patient healthy, regular medication
+2025-10-26T09:34:52 | P1117 | Patient reports breathlessness and fever
+2025-10-14T21:34:52 | P1227 | Patient reports severe cough and fever
+2025-10-27T11:34:52 | P1354 | Patient reports severe cough and fever
+2025-10-27T17:34:52 | P1490 | Patient reports breathlessness and fever
+2025-11-13T07:34:52 | P1008 | Patient reports severe cough and fever
+2025-11-09T08:34:52 | P1299 | Patient reports mild headache
+2025-11-09T22:34:52 | P1141 | Routine visit, no symptoms
+2025-11-09T21:34:52 | P1017 | No fever, routine blood pressure check
+2025-10-25T08:34:52 | P1006 | Patient reports severe cough and fever
+2025-11-05T17:34:52 | P1319 | Patient healthy, regular medication
+2025-10-21T05:34:52 | P1371 | Mild fever, sore throat observed
+2025-11-07T09:34:52 | P1482 | Patient healthy, regular medication
+2025-10-16T17:34:52 | P1189 | Patient reports mild headache
+2025-11-01T19:34:52 | P1096 | Routine visit, no symptoms
+2025-11-06T07:34:52 | P1015 | Patient reports severe cough and fever
+2025-11-12T16:34:52 | P1473 | Patient reports mild headache
+2025-10-21T10:34:52 | P1436 | No fever, routine blood pressure check
+2025-10-22T17:34:52 | P1026 | No fever, routine blood pressure check
+2025-11-01T16:34:52 | P1083 | Patient reports mild headache
+2025-10-22T02:34:52 | P1497 | Mild fever, sore throat observed
+2025-11-02T18:34:52 | P1147 | Patient reports breathlessness and fever
+2025-10-30T13:34:52 | P1073 | Patient reports severe cough and fever
+2025-11-08T15:34:52 | P1428 | Breathlessness, cough worsened
+2025-10-29T08:34:52 | P1261 | Routine visit, no symptoms
+2025-11-08T08:34:52 | P1381 | Patient reports severe cough and fever
+2025-10-20T07:34:52 | P1399 | Patient reports mild headache
+2025-11-04T23:34:52 | P1085 | Routine visit, no symptoms
+2025-10-25T02:34:52 | P1065 | No fever, routine blood pressure check
+2025-10-23T07:34:52 | P1377 | Routine visit, no symptoms
+2025-10-23T18:34:52 | P1242 | Patient reports mild headache
+2025-11-09T00:34:52 | P1125 | No fever, routine blood pressure check
+2025-11-02T19:34:52 | P1005 | Patient healthy, regular medication
+2025-10-29T22:34:52 | P1414 | No fever, routine blood pressure check
+2025-10-22T02:34:52 | P1060 | Patient reports severe cough and fever
+2025-10-25T00:34:52 | P1420 | Breathlessness, cough worsened
+2025-10-17T11:34:52 | P1199 | Patient healthy, regular medication
+2025-10-30T03:34:52 | P1135 | No fever, routine blood pressure check
+2025-10-18T14:34:52 | P1043 | No fever, routine blood pressure check
+2025-11-01T17:34:52 | P1272 | Patient reports breathlessness and fever
+2025-10-28T07:34:52 | P1371 | Breathlessness, cough worsened
+2025-10-19T16:34:52 | P1282 | Breathlessness, cough worsened
+2025-10-18T16:34:52 | P1491 | Breathlessness, cough worsened
+2025-10-25T11:34:52 | P1417 | Patient reports severe cough and fever
+2025-11-10T13:34:52 | P1265 | Breathlessness, cough worsened
+2025-10-17T14:34:52 | P1412 | Patient reports mild headache
+2025-10-23T16:34:52 | P1395 | No fever, routine blood pressure check
+2025-10-17T22:34:52 | P1002 | Patient healthy, regular medication
+2025-11-09T01:34:52 | P1109 | Patient healthy, regular medication
+2025-11-05T01:34:52 | P1255 | Patient reports breathlessness and fever
+2025-10-22T04:34:52 | P1235 | Breathlessness, cough worsened
+2025-11-04T05:34:52 | P1096 | Mild fever, sore throat observed
+2025-11-01T14:34:52 | P1236 | Routine visit, no symptoms
+2025-10-17T19:34:52 | P1065 | Patient reports severe cough and fever
+2025-11-09T18:34:52 | P1208 | No fever, routine blood pressure check
+2025-11-03T21:34:52 | P1397 | Breathlessness, cough worsened
+2025-11-10T03:34:52 | P1449 | No fever, routine blood pressure check
+2025-10-30T23:34:52 | P1057 | Mild fever, sore throat observed
+2025-11-06T12:34:52 | P1387 | Breathlessness, cough worsened
+2025-10-28T02:34:52 | P1394 | Routine visit, no symptoms
+2025-10-27T17:34:52 | P1417 | Mild fever, sore throat observed
+2025-10-27T20:34:52 | P1452 | Patient reports breathlessness and fever
+2025-11-05T12:34:52 | P1123 | Patient reports mild headache
+2025-11-05T04:34:52 | P1326 | Patient healthy, regular medication
+2025-11-12T02:34:52 | P1326 | Routine visit, no symptoms
+2025-11-02T15:34:52 | P1237 | Mild fever, sore throat observed
+2025-10-19T04:34:52 | P1188 | No fever, routine blood pressure check
+2025-10-23T18:34:52 | P1361 | Patient reports breathlessness and fever
+2025-10-30T13:34:52 | P1298 | Breathlessness, cough worsened
+2025-11-02T05:34:52 | P1183 | Routine visit, no symptoms
+2025-10-22T10:34:52 | P1051 | Patient healthy, regular medication
+2025-11-13T03:34:52 | P1492 | Routine visit, no symptoms
+2025-10-24T23:34:52 | P1165 | No fever, routine blood pressure check
+2025-11-12T00:34:52 | P1181 | Mild fever, sore throat observed
+2025-10-28T11:34:52 | P1200 | Routine visit, no symptoms
+2025-11-09T16:34:52 | P1136 | Patient reports breathlessness and fever
+2025-10-21T20:34:52 | P1425 | Breathlessness, cough worsened
+2025-10-15T11:34:52 | P1295 | Patient reports breathlessness and fever
+2025-11-13T06:34:52 | P1378 | Patient reports mild headache
+2025-10-30T08:34:52 | P1107 | Mild fever, sore throat observed
+2025-10-28T21:34:52 | P1066 | Patient reports severe cough and fever
+2025-10-18T01:34:52 | P1335 | No fever, routine blood pressure check
+2025-11-03T11:34:52 | P1362 | Patient reports breathlessness and fever
+2025-11-02T21:34:52 | P1103 | Mild fever, sore throat observed
+2025-11-06T00:34:52 | P1089 | Patient reports breathlessness and fever
+2025-11-13T09:34:52 | P1088 | Breathlessness, cough worsened
+2025-10-20T16:34:52 | P1124 | Patient healthy, regular medication
+2025-10-26T12:34:52 | P1372 | No fever, routine blood pressure check
+2025-10-29T08:34:52 | P1431 | Patient reports mild headache
+2025-10-18T10:34:52 | P1217 | Patient reports mild headache
+2025-11-13T01:34:52 | P1174 | Patient reports breathlessness and fever
+2025-10-28T16:34:52 | P1222 | Patient reports breathlessness and fever
+2025-11-12T13:34:52 | P1272 | Breathlessness, cough worsened
+2025-11-03T02:34:52 | P1279 | Breathlessness, cough worsened
+2025-10-16T21:34:52 | P1319 | No fever, routine blood pressure check
+2025-10-29T04:34:52 | P1300 | Breathlessness, cough worsened
+2025-10-28T17:34:52 | P1245 | Patient healthy, regular medication
+2025-10-24T18:34:52 | P1167 | Mild fever, sore throat observed
+2025-11-09T13:34:52 | P1109 | Breathlessness, cough worsened
+2025-10-16T20:34:52 | P1412 | Patient healthy, regular medication
+2025-11-13T00:34:52 | P1028 | Patient reports mild headache
+2025-10-19T17:34:52 | P1314 | Breathlessness, cough worsened
+2025-10-31T04:34:52 | P1354 | Patient reports mild headache
+2025-10-23T07:34:52 | P1035 | Patient reports breathlessness and fever
+2025-11-11T08:34:52 | P1146 | Patient reports mild headache
+2025-11-11T22:34:52 | P1477 | Breathlessness, cough worsened
+2025-10-31T03:34:52 | P1270 | Patient reports mild headache
+2025-11-01T04:34:52 | P1431 | Breathlessness, cough worsened
+2025-10-29T09:34:52 | P1309 | Mild fever, sore throat observed
+2025-11-10T15:34:52 | P1118 | Mild fever, sore throat observed
+2025-11-08T07:34:52 | P1467 | Routine visit, no symptoms
+2025-11-08T15:34:52 | P1295 | Mild fever, sore throat observed
+2025-11-02T06:34:52 | P1364 | Mild fever, sore throat observed
+2025-11-04T21:34:52 | P1165 | Patient reports mild headache
+2025-11-03T10:34:52 | P1208 | Mild fever, sore throat observed
+2025-10-25T03:34:52 | P1488 | Patient healthy, regular medication
+2025-11-10T13:34:52 | P1293 | Patient reports mild headache
+2025-11-06T16:34:52 | P1356 | Mild fever, sore throat observed
+2025-10-14T19:34:52 | P1192 | Patient healthy, regular medication
+2025-10-22T07:34:52 | P1359 | Routine visit, no symptoms
+2025-10-28T07:34:52 | P1119 | Patient reports breathlessness and fever
+2025-11-06T10:34:52 | P1111 | Breathlessness, cough worsened
+2025-10-14T21:34:52 | P1463 | Routine visit, no symptoms
+2025-11-10T06:34:52 | P1255 | No fever, routine blood pressure check
+2025-11-01T23:34:52 | P1250 | Breathlessness, cough worsened
+2025-10-29T01:34:52 | P1313 | Mild fever, sore throat observed
+2025-10-28T23:34:52 | P1239 | Patient reports severe cough and fever
+2025-10-30T16:34:52 | P1478 | Breathlessness, cough worsened
+2025-10-25T16:34:52 | P1143 | No fever, routine blood pressure check
+2025-10-27T04:34:52 | P1238 | Mild fever, sore throat observed
+2025-10-17T03:34:52 | P1431 | Patient reports breathlessness and fever
+2025-10-29T22:34:52 | P1402 | Patient reports breathlessness and fever
+2025-10-23T09:34:52 | P1353 | Patient reports mild headache
+2025-11-01T18:34:52 | P1023 | Patient reports breathlessness and fever
+2025-10-21T08:34:52 | P1206 | Patient reports mild headache
+2025-11-11T06:34:52 | P1442 | Routine visit, no symptoms
+2025-10-18T21:34:52 | P1388 | Routine visit, no symptoms
+2025-11-13T12:34:52 | P1329 | Patient healthy, regular medication
+2025-11-03T19:34:52 | P1012 | Patient reports mild headache
+2025-10-22T01:34:52 | P1392 | Patient reports severe cough and fever
+2025-10-25T10:34:52 | P1096 | Patient reports breathlessness and fever
+2025-10-15T00:34:52 | P1125 | Patient healthy, regular medication
+2025-10-20T19:34:52 | P1217 | Patient reports severe cough and fever
+2025-11-11T15:34:52 | P1337 | Patient healthy, regular medication
+2025-10-16T12:34:52 | P1305 | Patient reports breathlessness and fever
+2025-10-19T01:34:52 | P1009 | Breathlessness, cough worsened
+2025-11-03T13:34:52 | P1249 | Routine visit, no symptoms
+2025-10-20T06:34:52 | P1424 | No fever, routine blood pressure check
+2025-10-25T12:34:52 | P1271 | Patient reports breathlessness and fever
+2025-10-31T10:34:52 | P1390 | Routine visit, no symptoms
+2025-10-24T04:34:52 | P1197 | Patient reports mild headache
+2025-11-04T21:34:52 | P1413 | Patient reports mild headache
+2025-10-26T09:34:52 | P1250 | No fever, routine blood pressure check
+2025-11-03T10:34:52 | P1463 | Patient reports breathlessness and fever
+2025-11-01T23:34:52 | P1103 | Routine visit, no symptoms
+2025-10-31T00:34:52 | P1362 | Patient healthy, regular medication
+2025-11-01T05:34:52 | P1443 | No fever, routine blood pressure check
+2025-10-16T17:34:52 | P1016 | Patient reports severe cough and fever
+2025-11-07T13:34:52 | P1431 | Patient reports breathlessness and fever
+2025-10-24T19:34:52 | P1372 | Mild fever, sore throat observed
+2025-10-29T14:34:52 | P1158 | Patient reports mild headache
+2025-11-04T04:34:52 | P1358 | Patient reports mild headache
+2025-10-24T07:34:52 | P1331 | Mild fever, sore throat observed
+2025-10-18T08:34:52 | P1215 | Patient reports mild headache
+2025-11-01T02:34:52 | P1199 | Patient reports breathlessness and fever
+2025-11-06T05:34:52 | P1149 | Patient reports breathlessness and fever
+2025-11-06T13:34:52 | P1341 | Patient reports mild headache
+2025-10-25T11:34:52 | P1490 | Mild fever, sore throat observed
+2025-11-12T23:34:52 | P1443 | Patient reports severe cough and fever
+2025-10-23T17:34:52 | P1274 | Patient reports breathlessness and fever
+2025-11-06T15:34:52 | P1370 | Breathlessness, cough worsened
+2025-10-30T13:34:52 | P1221 | Patient reports breathlessness and fever
+2025-10-15T05:34:52 | P1040 | Routine visit, no symptoms
+2025-10-22T22:34:52 | P1191 | Patient reports severe cough and fever
+2025-11-02T13:34:52 | P1288 | Mild fever, sore throat observed
+2025-11-09T11:34:52 | P1428 | Patient reports mild headache
+2025-10-22T00:34:52 | P1401 | Mild fever, sore throat observed
+2025-10-22T04:34:52 | P1306 | Patient reports mild headache
+2025-10-18T16:34:52 | P1169 | No fever, routine blood pressure check
+2025-10-29T19:34:52 | P1171 | Patient reports breathlessness and fever
+2025-10-24T08:34:52 | P1291 | No fever, routine blood pressure check
+2025-11-08T19:34:52 | P1053 | Patient reports severe cough and fever
+2025-10-19T16:34:52 | P1195 | Patient reports severe cough and fever
+2025-10-21T03:34:52 | P1024 | Patient reports severe cough and fever
+2025-11-12T03:34:52 | P1231 | Routine visit, no symptoms
+2025-10-19T00:34:52 | P1260 | Patient reports severe cough and fever
+2025-11-10T03:34:52 | P1101 | No fever, routine blood pressure check
+2025-10-29T15:34:52 | P1286 | No fever, routine blood pressure check
+2025-10-29T11:34:52 | P1478 | Routine visit, no symptoms
+2025-11-03T00:34:52 | P1008 | Mild fever, sore throat observed
+2025-10-28T15:34:52 | P1127 | Patient reports mild headache
+2025-11-08T19:34:52 | P1432 | Routine visit, no symptoms
+2025-10-24T13:34:52 | P1408 | Routine visit, no symptoms
+2025-10-27T03:34:52 | P1201 | Routine visit, no symptoms
+2025-10-20T05:34:52 | P1483 | Routine visit, no symptoms
+2025-10-18T01:34:52 | P1172 | Patient reports breathlessness and fever
+2025-10-24T00:34:52 | P1451 | Routine visit, no symptoms
+2025-10-16T21:34:52 | P1117 | Routine visit, no symptoms
+2025-11-06T12:34:52 | P1352 | Mild fever, sore throat observed
+2025-10-25T17:34:52 | P1308 | Routine visit, no symptoms
+2025-10-25T23:34:52 | P1286 | Patient reports severe cough and fever
+2025-10-30T23:34:52 | P1436 | Patient reports breathlessness and fever
+2025-10-30T17:34:52 | P1470 | Patient reports breathlessness and fever
+2025-10-20T08:34:52 | P1322 | Patient reports mild headache
+2025-11-09T18:34:52 | P1146 | Patient reports mild headache
+2025-11-10T09:34:52 | P1387 | Patient reports mild headache
+2025-10-23T00:34:52 | P1131 | Breathlessness, cough worsened
+2025-10-25T05:34:52 | P1043 | Patient reports severe cough and fever
+2025-10-25T03:34:52 | P1119 | Patient reports breathlessness and fever
+2025-10-27T21:34:52 | P1183 | Patient reports breathlessness and fever
+2025-10-28T09:34:52 | P1048 | Routine visit, no symptoms
+2025-10-25T12:34:52 | P1453 | Patient reports mild headache
+2025-10-30T10:34:52 | P1026 | Routine visit, no symptoms
+2025-10-20T13:34:52 | P1014 | Patient reports breathlessness and fever
+2025-10-25T18:34:52 | P1428 | Patient reports severe cough and fever
+2025-10-14T20:34:52 | P1288 | Patient reports mild headache
+2025-10-22T08:34:52 | P1194 | Patient reports severe cough and fever
+2025-10-31T23:34:52 | P1217 | Mild fever, sore throat observed
+2025-10-21T21:34:52 | P1134 | Patient reports mild headache
+2025-10-15T12:34:52 | P1325 | Patient reports breathlessness and fever
+2025-11-03T17:34:52 | P1213 | Patient reports mild headache
+2025-10-22T02:34:52 | P1366 | Patient reports breathlessness and fever
+2025-11-06T14:34:52 | P1275 | Breathlessness, cough worsened
+2025-11-03T23:34:52 | P1006 | Routine visit, no symptoms
+2025-10-22T11:34:52 | P1416 | Patient healthy, regular medication
+2025-11-06T02:34:52 | P1106 | Routine visit, no symptoms
+2025-11-12T22:34:52 | P1470 | No fever, routine blood pressure check
+2025-10-21T16:34:52 | P1218 | Mild fever, sore throat observed
+2025-10-21T01:34:52 | P1231 | Patient reports severe cough and fever
+2025-10-15T02:34:52 | P1382 | Patient reports breathlessness and fever
+2025-10-31T11:34:52 | P1352 | Patient reports breathlessness and fever
+2025-11-08T09:34:52 | P1001 | Mild fever, sore throat observed
+2025-11-12T03:34:52 | P1059 | Patient reports mild headache
+2025-10-25T03:34:52 | P1083 | No fever, routine blood pressure check
+2025-10-24T08:34:52 | P1186 | No fever, routine blood pressure check
+2025-10-18T09:34:52 | P1409 | Mild fever, sore throat observed
+2025-10-23T13:34:52 | P1415 | Breathlessness, cough worsened
+2025-10-28T01:34:52 | P1412 | Mild fever, sore throat observed
+2025-10-16T03:34:52 | P1282 | Routine visit, no symptoms
+2025-10-28T11:34:52 | P1102 | Patient reports severe cough and fever
+2025-10-16T15:34:52 | P1154 | Routine visit, no symptoms
+2025-11-04T01:34:52 | P1308 | Patient reports breathlessness and fever
+2025-10-23T12:34:52 | P1207 | Patient healthy, regular medication
+2025-11-05T14:34:52 | P1498 | Breathlessness, cough worsened
+2025-10-24T10:34:52 | P1038 | Patient healthy, regular medication
+2025-10-21T21:34:52 | P1387 | Patient reports severe cough and fever
+2025-11-04T06:34:52 | P1125 | Patient healthy, regular medication
+2025-10-21T02:34:52 | P1096 | Patient reports breathlessness and fever
+2025-10-31T19:34:52 | P1119 | Mild fever, sore throat observed
+2025-11-02T08:34:52 | P1442 | Routine visit, no symptoms
+2025-11-13T06:34:52 | P1092 | Patient reports breathlessness and fever
+2025-10-31T13:34:52 | P1042 | Patient reports breathlessness and fever
+2025-10-16T22:34:52 | P1331 | Patient reports breathlessness and fever
+2025-10-21T12:34:52 | P1429 | Patient reports severe cough and fever
+2025-10-23T01:34:52 | P1154 | Mild fever, sore throat observed
+2025-10-14T18:34:52 | P1149 | Patient reports mild headache
+2025-10-17T09:34:52 | P1265 | Patient reports severe cough and fever
+2025-11-11T21:34:52 | P1078 | Patient reports breathlessness and fever
+2025-10-21T17:34:52 | P1219 | No fever, routine blood pressure check
+2025-10-22T21:34:52 | P1102 | Patient healthy, regular medication
+2025-11-10T06:34:52 | P1192 | Breathlessness, cough worsened
+2025-10-16T06:34:52 | P1235 | Breathlessness, cough worsened
+2025-10-14T19:34:52 | P1456 | Patient reports breathlessness and fever
+2025-11-12T17:34:52 | P1473 | Routine visit, no symptoms
+2025-10-23T13:34:52 | P1143 | Patient reports severe cough and fever
+2025-11-09T17:34:52 | P1269 | Patient reports breathlessness and fever
+2025-11-07T05:34:52 | P1257 | Patient reports breathlessness and fever
+2025-11-02T02:34:52 | P1126 | Patient healthy, regular medication
+2025-11-04T05:34:52 | P1085 | Patient reports breathlessness and fever
+2025-10-17T02:34:52 | P1335 | Patient reports severe cough and fever
+2025-11-01T04:34:52 | P1361 | Patient reports severe cough and fever
+2025-11-08T04:34:52 | P1383 | Patient healthy, regular medication
+2025-10-21T00:34:52 | P1201 | Mild fever, sore throat observed
+2025-11-04T06:34:52 | P1315 | Breathlessness, cough worsened
+2025-10-30T09:34:52 | P1446 | Breathlessness, cough worsened
+2025-11-09T16:34:52 | P1409 | Patient reports mild headache
+2025-10-23T01:34:52 | P1270 | Patient healthy, regular medication
+2025-11-03T20:34:52 | P1240 | Patient reports mild headache
+2025-11-08T01:34:52 | P1484 | Routine visit, no symptoms
+2025-11-02T10:34:52 | P1226 | Patient reports mild headache
+2025-10-29T15:34:52 | P1278 | Patient reports severe cough and fever
+2025-10-21T06:34:52 | P1095 | Mild fever, sore throat observed
+2025-11-10T10:34:52 | P1109 | Patient reports mild headache
+2025-10-26T20:34:52 | P1184 | Breathlessness, cough worsened
+2025-10-30T22:34:52 | P1284 | Breathlessness, cough worsened
+2025-11-05T19:34:52 | P1135 | Patient reports breathlessness and fever
+2025-11-09T02:34:52 | P1435 | No fever, routine blood pressure check
+2025-11-12T02:34:52 | P1023 | Patient reports severe cough and fever
+2025-10-28T09:34:52 | P1447 | Breathlessness, cough worsened
+2025-10-23T15:34:52 | P1348 | Patient healthy, regular medication
+2025-11-04T21:34:52 | P1165 | Patient reports severe cough and fever
+2025-10-25T06:34:52 | P1065 | Breathlessness, cough worsened
+2025-10-19T08:34:52 | P1402 | Patient reports mild headache
+2025-10-31T20:34:52 | P1387 | Patient healthy, regular medication
+2025-11-04T04:34:52 | P1110 | Patient reports breathlessness and fever
+2025-11-01T18:34:52 | P1393 | Patient reports severe cough and fever
+2025-10-15T17:34:52 | P1277 | Breathlessness, cough worsened
+2025-10-18T04:34:52 | P1499 | Breathlessness, cough worsened
+2025-11-08T01:34:52 | P1207 | Routine visit, no symptoms
+2025-11-03T23:34:52 | P1338 | No fever, routine blood pressure check
+2025-11-07T02:34:52 | P1446 | Patient reports breathlessness and fever
+2025-11-12T01:34:52 | P1313 | Routine visit, no symptoms
+2025-10-24T19:34:52 | P1205 | Patient reports mild headache
+2025-10-28T06:34:52 | P1330 | No fever, routine blood pressure check
+2025-11-05T17:34:52 | P1177 | No fever, routine blood pressure check
+2025-10-14T16:34:52 | P1403 | No fever, routine blood pressure check
+2025-11-12T18:34:52 | P1425 | Patient healthy, regular medication
+2025-10-28T08:34:52 | P1368 | Patient reports mild headache
+2025-10-19T17:34:52 | P1063 | Mild fever, sore throat observed
+2025-10-16T04:34:52 | P1244 | Patient healthy, regular medication
+2025-11-12T09:34:52 | P1415 | Routine visit, no symptoms
+2025-10-30T08:34:52 | P1488 | Breathlessness, cough worsened
+2025-11-11T22:34:52 | P1189 | Patient reports mild headache
+2025-11-04T11:34:52 | P1203 | Patient reports severe cough and fever
+2025-10-20T04:34:52 | P1100 | No fever, routine blood pressure check
+2025-11-05T22:34:52 | P1367 | Routine visit, no symptoms
+2025-10-16T19:34:52 | P1171 | Mild fever, sore throat observed
+2025-10-26T08:34:52 | P1034 | Mild fever, sore throat observed
+2025-11-02T17:34:52 | P1334 | Breathlessness, cough worsened
+2025-10-17T12:34:52 | P1113 | Patient reports severe cough and fever
+2025-10-26T09:34:52 | P1252 | Mild fever, sore throat observed
+2025-10-28T23:34:52 | P1065 | Routine visit, no symptoms
+2025-10-24T17:34:52 | P1077 | Patient reports severe cough and fever
+2025-10-20T23:34:52 | P1359 | No fever, routine blood pressure check
+2025-11-11T00:34:52 | P1259 | Patient healthy, regular medication
+2025-11-07T07:34:52 | P1256 | Patient reports severe cough and fever
+2025-11-07T00:34:52 | P1412 | Patient reports severe cough and fever
+2025-10-30T13:34:52 | P1337 | Patient reports mild headache
+2025-10-19T12:34:52 | P1034 | Routine visit, no symptoms
+2025-11-01T10:34:52 | P1054 | Patient reports severe cough and fever
+2025-10-17T12:34:52 | P1161 | Patient reports severe cough and fever
+2025-11-01T02:34:52 | P1072 | Patient reports severe cough and fever
+2025-10-26T20:34:52 | P1230 | Patient healthy, regular medication
+2025-10-22T09:34:52 | P1066 | Patient reports breathlessness and fever
+2025-10-20T15:34:52 | P1410 | Breathlessness, cough worsened
+2025-10-26T03:34:52 | P1178 | No fever, routine blood pressure check
+2025-10-16T18:34:52 | P1098 | Patient reports breathlessness and fever
+2025-11-07T13:34:52 | P1310 | Patient reports breathlessness and fever
+2025-10-23T15:34:52 | P1388 | Mild fever, sore throat observed
+2025-10-22T09:34:52 | P1239 | Patient reports breathlessness and fever
+2025-11-03T22:34:52 | P1030 | Breathlessness, cough worsened
+2025-10-20T02:34:52 | P1005 | Routine visit, no symptoms
+2025-10-22T08:34:52 | P1415 | Routine visit, no symptoms
+2025-10-18T12:34:52 | P1163 | No fever, routine blood pressure check
+2025-10-20T17:34:52 | P1237 | Mild fever, sore throat observed
+2025-11-06T10:34:52 | P1354 | Patient healthy, regular medication
+2025-10-27T12:34:52 | P1150 | No fever, routine blood pressure check
+2025-10-16T07:34:52 | P1324 | Patient reports mild headache
+2025-10-17T02:34:52 | P1172 | Patient reports breathlessness and fever
+2025-11-03T03:34:52 | P1167 | Patient reports mild headache
+2025-10-23T02:34:52 | P1276 | Patient reports mild headache
+2025-11-07T19:34:52 | P1181 | Patient reports breathlessness and fever
+2025-11-05T12:34:52 | P1087 | Patient reports severe cough and fever
+2025-10-15T02:34:52 | P1299 | Mild fever, sore throat observed
+2025-10-26T11:34:52 | P1040 | Patient reports breathlessness and fever
+2025-11-06T08:34:52 | P1265 | Patient reports mild headache
+2025-10-28T20:34:52 | P1278 | Patient reports breathlessness and fever
+2025-11-12T15:34:52 | P1033 | Mild fever, sore throat observed
+2025-10-30T08:34:52 | P1202 | Breathlessness, cough worsened
+2025-10-14T16:34:52 | P1362 | Patient reports breathlessness and fever
+2025-11-07T16:34:52 | P1093 | Breathlessness, cough worsened
+2025-10-30T05:34:52 | P1465 | Patient reports breathlessness and fever
+2025-10-24T01:34:52 | P1189 | Breathlessness, cough worsened
+2025-11-06T11:34:52 | P1288 | Patient healthy, regular medication
+2025-10-14T23:34:52 | P1473 | No fever, routine blood pressure check
+2025-11-13T04:34:52 | P1355 | Patient reports breathlessness and fever
+2025-10-15T01:34:52 | P1169 | No fever, routine blood pressure check
+2025-10-17T17:34:52 | P1479 | Breathlessness, cough worsened
+2025-11-06T16:34:52 | P1305 | Mild fever, sore throat observed
+2025-11-01T18:34:52 | P1201 | No fever, routine blood pressure check
+2025-11-07T02:34:52 | P1279 | Patient reports breathlessness and fever
+2025-11-13T09:34:52 | P1024 | Patient reports severe cough and fever
+2025-11-05T11:34:52 | P1492 | Patient reports severe cough and fever
+2025-10-21T03:34:52 | P1036 | Patient reports severe cough and fever
+2025-10-20T04:34:52 | P1104 | Routine visit, no symptoms
+2025-10-21T22:34:52 | P1224 | Patient reports severe cough and fever
+2025-10-30T09:34:52 | P1292 | Patient reports mild headache
+2025-11-12T21:34:52 | P1292 | Patient reports breathlessness and fever
+2025-10-17T02:34:52 | P1304 | Mild fever, sore throat observed
+2025-10-24T23:34:52 | P1395 | Patient reports severe cough and fever
+2025-10-25T18:34:52 | P1350 | Patient reports mild headache
+2025-11-09T15:34:52 | P1488 | Breathlessness, cough worsened
+2025-11-13T11:34:52 | P1341 | Patient reports mild headache
+2025-10-20T11:34:52 | P1077 | Patient reports breathlessness and fever
+2025-11-12T01:34:52 | P1091 | Breathlessness, cough worsened
+2025-10-21T03:34:52 | P1327 | No fever, routine blood pressure check
+2025-10-16T04:34:52 | P1126 | Routine visit, no symptoms
+2025-11-10T07:34:52 | P1323 | Mild fever, sore throat observed
+2025-10-17T14:34:52 | P1409 | Mild fever, sore throat observed
+2025-11-06T11:34:52 | P1312 | Breathlessness, cough worsened
+2025-10-29T15:34:52 | P1111 | Breathlessness, cough worsened
+2025-10-24T05:34:52 | P1289 | Patient reports severe cough and fever
+2025-11-10T05:34:52 | P1036 | Patient reports severe cough and fever
+2025-10-26T17:34:52 | P1142 | Routine visit, no symptoms
+2025-10-21T01:34:52 | P1143 | Breathlessness, cough worsened
+2025-10-23T11:34:52 | P1226 | No fever, routine blood pressure check
+2025-10-18T16:34:52 | P1313 | Routine visit, no symptoms
+2025-10-28T20:34:52 | P1332 | Patient reports severe cough and fever
+2025-11-07T01:34:52 | P1190 | Patient reports breathlessness and fever
+2025-11-04T03:34:52 | P1431 | No fever, routine blood pressure check
+2025-10-22T23:34:52 | P1061 | Breathlessness, cough worsened
+2025-11-06T09:34:52 | P1500 | No fever, routine blood pressure check
+2025-10-30T19:34:52 | P1343 | Breathlessness, cough worsened
+2025-10-14T20:34:52 | P1136 | Mild fever, sore throat observed
+2025-11-12T12:34:52 | P1357 | Patient reports mild headache
+2025-10-21T07:34:52 | P1217 | Patient healthy, regular medication
+2025-11-09T22:34:52 | P1148 | Breathlessness, cough worsened
+2025-10-25T00:34:52 | P1436 | Mild fever, sore throat observed
+2025-10-22T02:34:52 | P1364 | Mild fever, sore throat observed
+2025-10-18T00:34:52 | P1246 | Patient reports breathlessness and fever
+2025-10-31T11:34:52 | P1220 | Breathlessness, cough worsened
+2025-11-09T08:34:52 | P1417 | Patient healthy, regular medication
+2025-11-10T04:34:52 | P1411 | Routine visit, no symptoms
+2025-11-12T16:34:52 | P1246 | Patient reports severe cough and fever
+2025-10-20T04:34:52 | P1486 | Mild fever, sore throat observed
+2025-11-04T22:34:52 | P1196 | Patient healthy, regular medication
+2025-10-28T01:34:52 | P1070 | Patient healthy, regular medication
+2025-10-18T22:34:52 | P1057 | Patient reports breathlessness and fever
+2025-10-23T21:34:52 | P1268 | Patient reports mild headache
+2025-11-04T02:34:52 | P1230 | Patient reports severe cough and fever
+2025-11-13T13:34:52 | P1350 | Patient healthy, regular medication
+2025-11-02T17:34:52 | P1045 | Patient healthy, regular medication
+2025-11-08T23:34:52 | P1438 | Routine visit, no symptoms
+2025-10-16T04:34:52 | P1067 | Mild fever, sore throat observed
+2025-10-17T21:34:52 | P1131 | Breathlessness, cough worsened
+2025-10-20T12:34:52 | P1354 | Patient reports mild headache
+2025-10-14T21:34:52 | P1307 | Routine visit, no symptoms
+2025-10-17T07:34:52 | P1170 | Patient reports breathlessness and fever
+2025-10-24T04:34:52 | P1201 | No fever, routine blood pressure check
+2025-10-17T18:34:52 | P1056 | Breathlessness, cough worsened
+2025-11-02T00:34:52 | P1098 | Patient reports breathlessness and fever
+2025-11-06T17:34:52 | P1499 | Breathlessness, cough worsened
+2025-11-03T06:34:52 | P1157 | Mild fever, sore throat observed
+2025-11-01T10:34:52 | P1237 | No fever, routine blood pressure check
+2025-11-11T16:34:52 | P1034 | Patient healthy, regular medication
+2025-11-10T23:34:52 | P1437 | Mild fever, sore throat observed
+2025-11-12T18:34:52 | P1428 | Patient reports mild headache
+2025-10-23T16:34:52 | P1107 | Patient reports severe cough and fever
+2025-10-28T00:34:52 | P1210 | Mild fever, sore throat observed
+2025-10-24T15:34:52 | P1035 | Breathlessness, cough worsened
+2025-10-22T05:34:52 | P1028 | Patient healthy, regular medication
+2025-11-03T10:34:52 | P1333 | Patient reports breathlessness and fever
+2025-11-02T16:34:52 | P1364 | Routine visit, no symptoms
+2025-10-31T06:34:52 | P1181 | Breathlessness, cough worsened
+2025-11-07T16:34:52 | P1264 | Patient healthy, regular medication
+2025-10-23T04:34:52 | P1400 | Breathlessness, cough worsened
+2025-11-13T11:34:52 | P1218 | Mild fever, sore throat observed
+2025-10-21T04:34:52 | P1419 | Patient healthy, regular medication
+2025-10-27T08:34:52 | P1071 | No fever, routine blood pressure check
+2025-11-09T05:34:52 | P1488 | Patient reports breathlessness and fever
+2025-11-05T11:34:52 | P1446 | No fever, routine blood pressure check
+2025-11-03T05:34:52 | P1285 | Patient reports mild headache
+2025-11-07T23:34:52 | P1254 | No fever, routine blood pressure check
+2025-10-31T20:34:52 | P1472 | Patient healthy, regular medication
+2025-10-16T02:34:52 | P1474 | Patient reports breathlessness and fever
+2025-11-03T05:34:52 | P1359 | Breathlessness, cough worsened
+2025-10-24T18:34:52 | P1082 | Mild fever, sore throat observed
+2025-10-16T14:34:52 | P1067 | Routine visit, no symptoms
+2025-10-15T01:34:52 | P1380 | Patient reports breathlessness and fever
+2025-10-22T05:34:52 | P1167 | No fever, routine blood pressure check
+2025-11-05T10:34:52 | P1051 | Mild fever, sore throat observed
+2025-10-30T11:34:52 | P1400 | Patient reports breathlessness and fever
+2025-11-12T12:34:52 | P1399 | Patient reports mild headache
+2025-10-26T05:34:52 | P1481 | Patient reports severe cough and fever
+2025-10-15T21:34:52 | P1302 | Mild fever, sore throat observed
+2025-11-11T03:34:52 | P1306 | No fever, routine blood pressure check
+2025-11-07T14:34:52 | P1071 | Mild fever, sore throat observed
+2025-11-12T04:34:52 | P1347 | Patient reports mild headache
+2025-10-17T15:34:52 | P1152 | Patient reports breathlessness and fever
+2025-10-26T04:34:52 | P1013 | Patient reports severe cough and fever
+2025-10-27T14:34:52 | P1474 | Mild fever, sore throat observed
+2025-10-27T13:34:52 | P1293 | Mild fever, sore throat observed
+2025-11-08T04:34:52 | P1186 | Patient healthy, regular medication
+2025-10-21T20:34:52 | P1177 | Routine visit, no symptoms
+2025-10-25T14:34:52 | P1445 | Patient healthy, regular medication
+2025-10-17T20:34:52 | P1122 | Patient reports mild headache
+2025-11-12T15:34:52 | P1204 | Mild fever, sore throat observed
+2025-11-01T00:34:52 | P1129 | No fever, routine blood pressure check
+2025-10-23T19:34:52 | P1492 | Mild fever, sore throat observed
+2025-10-15T17:34:52 | P1142 | Patient reports breathlessness and fever
+2025-11-09T13:34:52 | P1127 | Patient reports breathlessness and fever
+2025-10-30T18:34:52 | P1196 | Mild fever, sore throat observed
+2025-11-03T14:34:52 | P1163 | Mild fever, sore throat observed
+2025-10-16T11:34:52 | P1218 | Mild fever, sore throat observed
+2025-10-18T02:34:52 | P1359 | Breathlessness, cough worsened
+2025-10-24T12:34:52 | P1481 | Mild fever, sore throat observed
+2025-11-02T03:34:52 | P1417 | Routine visit, no symptoms
+2025-10-18T20:34:52 | P1192 | Patient reports severe cough and fever
+2025-10-23T08:34:52 | P1282 | Breathlessness, cough worsened
+2025-11-04T23:34:52 | P1176 | Patient reports breathlessness and fever
+2025-11-09T04:34:52 | P1424 | Patient reports severe cough and fever
+2025-11-09T01:34:52 | P1047 | Routine visit, no symptoms
+2025-10-31T12:34:52 | P1168 | Routine visit, no symptoms
+2025-11-12T04:34:52 | P1330 | Patient healthy, regular medication
+2025-11-11T20:34:52 | P1416 | Breathlessness, cough worsened
+2025-11-09T22:34:52 | P1158 | Mild fever, sore throat observed
+2025-10-25T22:34:52 | P1152 | Patient reports mild headache
+2025-10-23T14:34:52 | P1110 | Patient reports breathlessness and fever
+2025-10-27T18:34:52 | P1345 | No fever, routine blood pressure check
+2025-11-08T13:34:52 | P1236 | Routine visit, no symptoms
+2025-10-25T14:34:52 | P1423 | Patient healthy, regular medication
+2025-10-15T10:34:52 | P1047 | Patient reports breathlessness and fever
+2025-10-18T09:34:52 | P1082 | Patient reports mild headache
+2025-10-21T05:34:52 | P1060 | Breathlessness, cough worsened
+2025-11-04T23:34:52 | P1277 | Patient healthy, regular medication
+2025-11-06T12:34:52 | P1067 | No fever, routine blood pressure check
+2025-10-29T09:34:52 | P1144 | Routine visit, no symptoms
+2025-10-19T00:34:52 | P1318 | Patient reports mild headache
+2025-10-22T14:34:52 | P1270 | Routine visit, no symptoms
+2025-10-29T05:34:52 | P1206 | Patient healthy, regular medication
+2025-10-18T17:34:52 | P1045 | Patient reports mild headache
+2025-10-23T13:34:52 | P1129 | Mild fever, sore throat observed
+2025-11-04T13:34:52 | P1202 | Patient healthy, regular medication
+2025-11-11T10:34:52 | P1113 | Patient reports breathlessness and fever
+2025-10-19T16:34:52 | P1274 | Breathlessness, cough worsened
+2025-10-19T19:34:52 | P1472 | Patient reports severe cough and fever
+2025-10-24T02:34:52 | P1128 | Patient reports breathlessness and fever
+2025-11-09T03:34:52 | P1036 | Patient reports severe cough and fever
